@@ -31,9 +31,10 @@ exports.default = function() {
 };
 ```
 
-1. digofile 没有复杂的流概念，总体更短更直观。
-2. 通过 `digo -d` 可以快速调试 digofile，而调试 gulpfile 比较麻烦。
-3. 通过 VSCode 编写 digofile.js 会有良好的智能提示。
+1. 显然，digo 更短更直观。
+2. 在书写有时序的多任务时 digo 会更轻松且不容易出错。
+3. 通过 `digo -d` 可以快速调试 digofile，而调试 gulpfile 比较麻烦。
+4. 通过 VSCode 编写 digofile.js 会有良好的智能提示。
 
 报错提示
 -------------------------------
