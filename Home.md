@@ -19,10 +19,10 @@
     - [共享你的插件](编写插件#共享你的插件)
 
 ## 实战教程
-- [如何：使用 digo 构建 Web 前端项目](如何：使用 digo 构建 Web 前端项目)
-- [如何：使用 digo 构建 Node + TypeScript 项目](如何：使用 digo 构建 Node + TypeScript 项目)
-- [如何：使用 digo 实现服务器自动部署](如何：使用 digo 实现服务器自动部署)
-- [如何：通过 API 执行 digo](如何：通过 API 执行 digo)
+- [如何：使用 digo 构建 Web 前端项目](如何：使用-digo-构建-Web-前端项目)
+- [如何：使用 digo 构建 Node + TypeScript 项目](如何：使用-digo-构建-Node-+-TypeScript-项目)
+- [如何：使用 digo 实现服务器自动部署](如何：使用-digo-实现服务器自动部署)
+- [如何：通过 API 执行 digo](如何：通过-API-执行-digo)
 - [如何：只生成当前目录下的文件](如何：只生成当前目录下的文件)
 
 ## 参考手册
