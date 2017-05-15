@@ -1,6 +1,4 @@
-文档目录
---------------------------------------------------------
-### 指南
+## 指南
 - [入门指南](入门指南)
 - [任务系统](任务系统)
     - [定义任务](任务系统#定义任务)
@@ -20,14 +18,14 @@
     - [插件规范](编写插件#插件规范)
     - [共享你的插件](编写插件#共享你的插件)
 
-### 实战教程
+## 实战教程
 - [如何：使用 digo 构建 Web 前端项目](如何：使用 digo 构建 Web 前端项目)
 - [如何：使用 digo 构建 Node + TypeScript 项目](如何：使用 digo 构建 Node + TypeScript 项目)
 - [如何：使用 digo 实现服务器自动部署](如何：使用 digo 实现服务器自动部署)
 - [如何：通过 API 执行 digo](如何：通过 API 执行 digo)
 - [如何：只生成当前目录下的文件](如何：只生成当前目录下的文件)
 
-### 参考手册
+## 参考手册
 - [API 文档](http://digojs.github.io/api)
     - [`digo.src(...patterns)`](https://digojs.github.io/api/globals.html#src)
     - [`digo.exec(command, options?, callback?)`](https://digojs.github.io/api/globals.html#exec)
@@ -36,10 +34,9 @@
     - [`digo.then(callback)`](https://digojs.github.io/api/globals.html#then)
     - [`digo.FileList`](https://digojs.github.io/api/classes/filelist.html)
     - [`digo.File`](https://digojs.github.io/api/classes/file.html)
-- [命令行 & 配置选项](命令行选项)
+- [命令行 & 配置选项](命令行和选项)
 
-### 其它
-- [digo vs gulp](digo vs gulp)
-- [digo vs webpack](digo vs webpack)
+## 其它
+- [digo vs gulp/webpack](digo-vs-gulp-webpack)
 - [常见问题](常见问题)
 - [更新历史](更新历史)
