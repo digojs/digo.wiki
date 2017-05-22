@@ -13,7 +13,7 @@ project/
     ┃    ┃    ┗━ page2.less
     ┃    ┣━ fonts/
     ┃    ┗━ images/
-    ┣━ libs/                存放所有模块组件和第三方框架。不直接发布上线。
+    ┣━ components/                存放所有模块组件和第三方框架。不直接发布上线。
     ┃    ┣━ jquery/
     ┃    ┃    ┣━ jquery-2.1.0.min.js
     ┃    ┃    ┗━ package.json
@@ -24,7 +24,7 @@ project/
     ┃    ┃    ┣━ header.less
     ┃    ┃    ┗━ package.json
     ┃    ┗━ datePicker/
-    ┃         ┣━ datePicker.ts
+    ┃         ┣━ datePicker.tsx
     ┃         ┣━ datePicker.less
     ┃         ┗━ package.json
     ┗━ pages/               存放所有页面。发布到 Web 服务器。
@@ -79,32 +79,32 @@ project/
 
 二级目录中的每个页面除了引用全局的 common 文件还要引用各自二级目录的 common 文件。
 
-### libs
-libs 所有模块组件和第三方框架。
-libs 目录不直接发布上线，而是被 assets 下的文件通过 `require()`、`import` 等方式导入。
+### components
+components 所有模块组件和第三方框架。
+components 目录不直接发布上线，而是被 assets 下的文件通过 `require()`、`import` 等方式导入。
 打包工具会负责**按需**将 libs 的代码合并到 assets 内。
 
 如果有多个项目且这些项目共用一些组件，则将需要共享的组件放在外部：
 
 ```
 workspace/
-    ┣━ components/
-    ┃     ┗━ src/
+    ┣━ lib/
+    ┃     ┗━ components/
     ┃         ┗━ datePicker/
     ┃               ┣━ datePicker.ts
     ┃               ┣━ datePicker.less
     ┃               ┗━ package.json
     ┣━ project1/
     ┃     ┣━ assets/
-    ┃     ┣━ libs/
+    ┃     ┣━ components/
     ┃     ┗━ pages/
     ┗━ project2/
           ┣━ assets/
-          ┣━ libs/
+          ┣━ components/
           ┗━ pages/
 ```
 
-从引用关系上，只能按 pages -> assets -> libs 的方向引用，不能反向引用或者跳级引用。
+从引用关系上，只能按 pages -> assets -> components 的方向引用，不能反向引用或者跳级引用。
 
 构建脚本
 -------------------------------------------
@@ -152,8 +152,8 @@ exports.watch = function() {
 };
 
 exports.server = function() {
-    require("digo-server").startServer({
-        url: "http://localhost:8080/",
+    digo.startServer({
+        port: 8080,
         task: exports.build
     });
 };
